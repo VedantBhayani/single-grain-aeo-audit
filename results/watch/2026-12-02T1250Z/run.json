@@ -1,0 +1,200 @@
+{
+ "summary": {
+  "run_at": "2026-12-02T12:48+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 5,
+  "queued_left": 0,
+  "failing_now": 13,
+  "new_failures": 2,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 1,
+  "parallel_cost_usd": 0.001,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/context-rot/",
+   "lastmod": "2026-12-01",
+   "live": true,
+   "title": "What Is Context Rot: How Do You Keep AI Agents on Track?",
+   "published": "2026-12-01",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "11 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-02T12:48+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/land-and-expand-strategy-how-to-guide/",
+   "lastmod": "2026-12-01",
+   "live": true,
+   "title": "Land and Expand Strategy: How to Grow Small Deals into Big Ones",
+   "published": "2026-12-01",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2017: All articles Consultants & Agency Owners How Adam Callinan Grew BottleKeeper to an 8-Figure Revenue with 0 Employees in 3.5 Years Raghav Haran · May 15th, 2017 · 10 min read Analytics All About B2A: AI Bot Traffic vs Real Revenue Eric Siu ·"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2016: All articles Consultants & Agency Owners How Adam Callinan Grew BottleKeeper to an 8-Figure Revenue with 0 Employees in 3.5 Years Raghav Haran · May 15th, 2017 · 10 min read Analytics All About B2A: AI Bot Traffic vs Real Revenue Eric Siu ·"
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "11 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-02T12:48+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/lead-routing/",
+   "lastmod": "2026-12-01",
+   "live": true,
+   "title": "Lead Routing: 5 Must-Know Lead Routing Best Practices",
+   "published": "2026-12-01",
+   "modified": "",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+    }
+   ],
+   "warn": [],
+   "suggestions": [
+    {
+     "claim": "link https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+     "p": 0.09,
+     "sources": []
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-02T12:48+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/linkedin-ad-library/",
+   "lastmod": "2026-12-01",
+   "live": true,
+   "title": "LinkedIn Ad Library: How to Turn Competitor Ads Into a Lead List",
+   "published": "2026-12-01",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2019: All articles Digital Marketing Strategy How to Apply AI Competitor Analysis SEO in 2025 Eric Siu · November 14th, 2025 · 7 min read Digital Marketing How to Perform Marketing Competitor Analysis (+ 6 Best Tools Comparison) Joydeep Bhattacha"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/services/linkedin-advertising/ -> 200 (redirects to https://www.singlegrain.com/linkedin-ads-agency/)"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-02T12:48+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/streisand-effect-how-to-guide/",
+   "lastmod": "2026-12-01",
+   "live": true,
+   "title": "Streisand Effect: How to Answer Criticism (with Examples!)",
+   "published": "2026-12-01",
+   "modified": "",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.techdirt.com/2005/01/05/since-when-is-it-illegal-to-just-mention-a-trademark-online/"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2003: The name comes from a 2003 lawsuit."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2003: The term traces back to 2003."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2005: Techdirt founder Mike Masnick coined the phrase in a January 2005 post about a resort that threatened a small website."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2013: Unflattering Photos After a Big Performance After Beyoncé’s 2013 Super Bowl halftime show, her publicist reportedly asked BuzzFeed to remove a set of unflattering photos."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2003: It comes from Barbra Streisand’s 2003 lawsuit over an aerial photo of her Malibu home."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2005: Techdirt’s Mike Masnick coined the phrase in 2005."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2005: The original Malibu photo lawsuit, a resort’s legal threat against a small website in 2005, and a request to remove unflattering photos after Beyonce’s 2013 Super Bowl show are among the best known."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2013: The original Malibu photo lawsuit, a resort’s legal threat against a small website in 2005, and a request to remove unflattering photos after Beyonce’s 2013 Super Bowl show are among the best known."
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "9 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link https://www.techdirt.com/2005/01/05/since-when-is-it-illegal-to-just-mention-a-trademark-online/",
+     "p": 0.09,
+     "sources": []
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-02T12:48+00:00",
+   "was_failing": false,
+   "news": true
+  }
+ ]
+}
