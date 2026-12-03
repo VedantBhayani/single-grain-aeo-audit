@@ -1,0 +1,289 @@
+{
+ "summary": {
+  "run_at": "2026-12-03T16:58+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 8,
+  "queued_left": 0,
+  "failing_now": 13,
+  "new_failures": 0,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 0,
+  "parallel_cost_usd": 0.0,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/agentic-search-optimization-guide/",
+   "lastmod": "2026-12-02",
+   "live": true,
+   "title": "Is Agentic Search Optimization the New AEO? Agentic SEO Guide",
+   "published": "2026-12-02",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-03T16:58+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-acceptable-use-policy-guide/",
+   "lastmod": "2026-12-02",
+   "live": true,
+   "title": "AI Acceptable Use Policy: What Should Your Team's Rules Cover?",
+   "published": "2026-12-02",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-03T16:58+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-training-for-employees-upskill-plan/",
+   "lastmod": "2026-12-02",
+   "live": true,
+   "title": "AI Training for Employees: How to Upskill Your Team’s AI Fluency",
+   "published": "2026-12-02",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-03T16:58+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/build-vs-buy-software/",
+   "lastmod": "2026-12-02",
+   "live": true,
+   "title": "Build vs Buy AI: When Should Your Team Build Its Own Tools?",
+   "published": "2026-12-02",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "8 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-03T16:58+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/funnel-hacking-sales-guide/",
+   "lastmod": "2026-12-02",
+   "live": true,
+   "title": "Funnel Hacking: How to Reverse Engineer a Competitor's Funnel",
+   "published": "2026-12-02",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-03T16:58+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/link-building/internal-linking-best-practices-to-boost-your-seo-in-2026/",
+   "lastmod": "2026-12-02",
+   "live": true,
+   "title": "Internal Linking Best Practices to Boost Your SEO in 2026",
+   "published": "2025-10-29",
+   "modified": "2026-12-02",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "4 internal links, none to /agency/, /services/ or the service sitemap"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog-posts/link-building/are-backlinks-still-good-for-seo/ -> 200 (redirects to https://www.singlegrain.com/blog/ms/ai-and-writing-2/)"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-03T16:58+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/pay-per-click/alternative-ad-networks/",
+   "lastmod": "2026-12-02",
+   "live": true,
+   "title": "15 Best Alternative Ad Networks to Google | Single Grain",
+   "published": "2023-11-14",
+   "modified": "2026-12-02",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.wordstream.com/blog/ws/2016/02/29/google-adwords-industry-benchmarks"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.wordstream.com/blog/ws/2017/02/28/facebook-advertising-benchmarks"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.wordstream.com/blog/ws/2015/02/25/bings-ads-vs-google-adwords"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2008: 6) BuySellAds Operating since 2008, BuySellAds (BSA) offers advertisers a mix of display ads, media buys, sponsored content and custom unit opportunities."
+    },
+    {
+     "rule": "video_not_embedded",
+     "name": "His video linked, not embedded",
+     "evidence": "2 video(s) linked, 0 players embedded"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=fwnENGothDk"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=YeKxOPGK8H8"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog/ms/website-conversion-optimization/ -> 410"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/digital-marketing/how-to-set-up-a-high-converting-facebook-retargeting-campaign/ -> 200 (redirects to https://www.singlegrain.com/blog/ms/ai-and-writing-10/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/seo/click-through-rates/ -> 200 (redirects to https://www.singlegrain.com/conversion-rate/increase-organic-ctr/)"
+    },
+    {
+     "rule": "no_toc",
+     "name": "No table of contents",
+     "evidence": "no auto-toc block"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link https://www.wordstream.com/blog/ws/2016/02/29/google-adwords-industry-benchmarks",
+     "p": 0.81,
+     "sources": [
+      {
+       "url": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+       "title": "Google Ads Benchmarks 2026: Competitive Data & Insights for Every Industry | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/2025-google-ads-benchmarks?product=machine-learning",
+       "title": "Google Ads Benchmarks 2025: Competitive Data & Insights for Every Industry | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/2024-google-ads-benchmarks",
+       "title": "Google Ads Benchmarks 2024: New Trends & Insights for Key Industries | WordStream"
+      }
+     ]
+    },
+    {
+     "claim": "link https://www.wordstream.com/blog/ws/2017/02/28/facebook-advertising-benchmarks",
+     "p": 0.82,
+     "sources": [
+      {
+       "url": "https://www.wordstream.com/ppc-benchmarks",
+       "title": "Digital Benchmarks by Industry: PPC | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/facebook-ads-benchmarks-2026",
+       "title": "Facebook Ads Benchmarks 2026: NEW Data, Trends, & Insights for Your Industry | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/resources/facebook-benchmarks",
+       "title": "Facebook Ads Benchmarks for 2026: NEW Data, Trends, & Insights for Your Industry | WordStream"
+      }
+     ]
+    },
+    {
+     "claim": "link https://www.wordstream.com/blog/ws/2015/02/25/bings-ads-vs-google-adwords",
+     "p": 0.53,
+     "sources": [
+      {
+       "url": "https://www.wordstream.com/blog/google-ads-cost",
+       "title": "How Much Does Google Ads Cost? | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/google-ads-industry-benchmarks-lookup",
+       "title": "Google Ads Industry Benchmarks Lookup | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/online-advertising-costs",
+       "title": "The Comprehensive Guide to Online Advertising Costs for 2026"
+      }
+     ]
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-03T16:58+00:00",
+   "was_failing": true,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/meta-partnership-ads/",
+   "lastmod": "2026-12-03",
+   "live": true,
+   "title": "Meta Partnership Ads: What They Are and How Brands Use Them",
+   "published": "2026-10-23",
+   "modified": "2026-12-03",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-03T16:58+00:00",
+   "was_failing": false,
+   "news": true
+  }
+ ]
+}
