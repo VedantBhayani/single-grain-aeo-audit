@@ -1,0 +1,918 @@
+{
+ "summary": {
+  "run_at": "2026-12-04T22:16+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 35,
+  "queued_left": 0,
+  "failing_now": 17,
+  "new_failures": 4,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 8,
+  "parallel_cost_usd": 0.008,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/analytics/competitive-website-analysis-tools/",
+   "lastmod": "2026-12-03",
+   "live": true,
+   "title": "9 Tools to Easily Perform Competitive Website Analysis",
+   "published": "2019-08-01",
+   "modified": "2026-12-03",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.npr.org/2012/09/04/160574895/transcript-julian-castros-dnc-keynote-address"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2017/06/21-Point-On-Page-SEO-Checklist.pdf"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://money.cnn.com/2015/04/01/news/pet-rock-founder-gary-dahl-dead/index.html"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.forbes.com/sites/jiawertz/2019/05/01/why-marketing-your-product-is-more-important-than-the-product-itself/#62143e3f21a1"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.cnbc.com/2019/05/01/how-jollibee-beat-competition-from-mcdonalds-to-build-a-global-brand.html"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.cnbc.com/2019/05/01/how-jollibee-beat-competition-from-mcdonalds-to-build-a-global-brand.html"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2017/06/21-Point-On-Page-SEO-Checklist.pdf"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2017/06/21-Point-On-Page-SEO-Checklist.pdf"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "1975: In 1975, the ad executive launched a line of smooth stones marketed as live pets, packed in custom cardboard boxes with straw and breathing holes."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "1975: By February of 1975, he had sold 1.5 million pet rocks for four dollars each: The Pet Rock was a fad, and it died out after six months."
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "18 internal links, none to /agency/, /services/ or the service sitemap"
+    },
+    {
+     "rule": "link_unchecked",
+     "name": "Internal link could not be checked",
+     "evidence": "https://www.singlegrain.com/blog-posts/search-engine-optimization/seo-broken-link-linkbuilding/ -> 301"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/podcast/canvaspops-genius-customer-acquisition-strategy-innovated-competition/ -> 410"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/user-experience/making-data-driven-decisions-for-better-website-ux/ -> 410"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link https://www.npr.org/2012/09/04/160574895/transcript-julian-castros-dnc-keynote-address",
+     "p": 0.18,
+     "sources": []
+    },
+    {
+     "claim": "link https://www.singlegrain.com/wp-content/uploads/2017/06/21-Point-On-Page-SEO-Checklist.pdf",
+     "p": 0.33,
+     "sources": []
+    },
+    {
+     "claim": "link https://money.cnn.com/2015/04/01/news/pet-rock-founder-gary-dahl-dead/index.html",
+     "p": 0.7,
+     "sources": [
+      {
+       "url": "https://www.cnn.com/2015/04/01/news/pet-rock-founder-gary-dahl-dead",
+       "title": "Pet Rock founder Gary Dahl dead at 78 | CNN Business"
+      },
+      {
+       "url": "https://www.nytimes.com/2015/04/01/us/gary-dahl-inventor-of-the-pet-rock-dies-at-78.html",
+       "title": "Gary Dahl, Inventor of the Pet Rock, Dies at 78 - The New York Times"
+      },
+      {
+       "url": "https://apnews.com/general-news-c1b18cf80db7472c960b01f4b8c487b5",
+       "title": "Gary Dahl, creator of 70s fad Pet Rock, dies at 78 in US | AP News"
+      }
+     ]
+    },
+    {
+     "claim": "link https://www.forbes.com/sites/jiawertz/2019/05/01/why-marketing-your-product-is-more-important-than-the-product-itself/#62143e3f21a1",
+     "p": 0.23,
+     "sources": []
+    },
+    {
+     "claim": "link https://www.cnbc.com/2019/05/01/how-jollibee-beat-competition-from-mcdonalds-to-build-a-global-brand.html",
+     "p": 0.58,
+     "sources": [
+      {
+       "url": "https://www.theatlantic.com/magazine/2026/01/jollibee-fried-chicken-american-fast-food/684949/",
+       "title": "Can Jollibee Beat American Fast Food at Its Own Game?"
+      },
+      {
+       "url": "https://www.fortune.com/asia/2024/06/17/jollibee-southeast-asia-500-jfc-ernesto-tanmantiong-acquisitions-global-brands",
+       "title": "How Jollibee CEO Ernesto Tanmantiong is scaling his restaurant business beyond the Philippines | Fortune"
+      },
+      {
+       "url": "https://www.cnbc.com/make-it/2019/05/01/how-jollibee-beat-competition-from-mcdonalds-to-build-a-global-brand.html",
+       "title": "How Jollibee beat competition from McDonald's to build a global brand"
+      }
+     ]
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/link-building/5-types-of-guest-post-content-that-support-your-link-building/",
+   "lastmod": "2026-12-03",
+   "live": true,
+   "title": "5 Types of Guest-Post Content that Support Your Link-Building Efforts",
+   "published": "2019-04-22",
+   "modified": "2026-12-03",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2019/04/Content-Expansion.pdf"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2019/04/Content-Expansion.pdf"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2019/04/Content-Expansion.pdf"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2018: It’s also one of the best types of content to present on your site, your blog and social posts, speaking to all of your audiences.” Proprietary data lets you make broader statements, such as: “X retailers publish on Twitter X times each day"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog-posts/blogging/10-ways-to-generate-topics-and-write-high-ranking-blog-posts/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/5-great-ways-to-ideate-for-your-blog-posts/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/digital-marketing/marketers-guide-to-link-building/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/link-building/the-ultimate-guide-to-link-building-with-content/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/episodes/marketing-school/7-ways-to-nail-the-skyscraper-technique-ep-92/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/link-building/the-ultimate-guide-to-link-building-with-content/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/marketing-strategy/guide-to-competitive-pricing-strategies-b2c-b2b/ -> 200 (redirects to https://www.singlegrain.com/marketing-strategy/competitive-pricing-strategies-b2c-b2b/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/seo/influencer-marketing-for-seo-how-to-build-links-with-influencer-outreach/ -> 200 (redirects to https://www.singlegrain.com/content-marketing-strategy-2/guide-influencer-marketing/)"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link https://www.singlegrain.com/wp-content/uploads/2019/04/Content-Expansion.pdf",
+     "p": 0.31,
+     "sources": []
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/410-status-code/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "404 vs 410: Which Status Code Should Your Removed Pages Return?",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/agentic-advertising/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Agentic Advertising: Should AI Agents Control Your Ad Budget?",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-overview-tracking/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "AI Overview Tracking: What Search Console's New Report Will Show",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-shopping-agents/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "AI Shopping Agents Want Discounts. Is Your Support Team Ready?",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "An Andreessen Horowitz study found price was the top reason agents gave for a pick, at 43%, with reviews next at 30%."
+    },
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "In the same study, a discount under 10% did not sway the agent at all."
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-voice-agent-for-sales/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "AI Voice Agent for Sales: 5 Mistakes That Lose Calls and the Fix",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "Fish Audio says it measured Transcribe Stream 2 on phone-quality calls, where it reports a 7.22% utterance error rate."
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/back-button-hijacking/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Back Button Hijacking: Is Your Site Breaking Google's Spam Rule?",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/brand-positioning-statement/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Brand Positioning Statement: How to Write One Sales Will Use",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/cac-payback-period/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "CAC Payback Period: How to Calculate It and What Good Looks Like",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "9 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/claude-code-for-marketing/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Claude Code for Marketing: Set Your Team Rules Once in CLAUDE.md",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/conversions/ultimate-guide-to-conversion-rate-optimization/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "The Ultimate Guide to Conversion Rate Optimization - Single Grain",
+   "published": "2017-01-03",
+   "modified": "2026-12-04",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link http://www.wordstream.com/blog/ws/2015/05/21/how-much-does-adwords-cost"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2015: Paid social is cheaper by comparison, yet costs climb there too: average CPC is around 40 cents worldwide , up roughly 10 cents from 2015."
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "5 internal links, none to /agency/, /services/ or the service sitemap"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/conversions-2/5-important-landing-page-elements-you-should-be-ab-testing/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/conversions/5-important-landing-page-elements-you-should-be-ab-testing/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/conversions-2/create-ctas-actually-cause-action/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/conversions/create-ctas-actually-cause-action/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/conversions-2/how-to-set-up-goals-funnels-google-analytics-v5/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/conversions/how-to-set-up-goals-funnels-google-analytics-v5/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/marketing-funnels/step-by-step-guide-how-to-build-a-high-quality-marketing-funnel/ -> 200 (redirects to https://www.singlegrain.com/blog/how-to-create-marketing-funnel/)"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link http://www.wordstream.com/blog/ws/2015/05/21/how-much-does-adwords-cost",
+     "p": 0.79,
+     "sources": [
+      {
+       "url": "https://www.wordstream.com/blog/conversion-rate-benchmarks?id=115",
+       "title": "Conversion Rate Benchmarks for YOUR Industry (Exclusive Data!) | WordStream"
+      },
+      {
+       "url": "http://www.wordstream.com/blog/google-ads-cost",
+       "title": "How Much Does Google Ads Cost? | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+       "title": "Google Ads Benchmarks 2026: Competitive Data & Insights for Every Industry | WordStream"
+      }
+     ]
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ecommerce-category-page-seo/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Ecommerce Category Page SEO: How Many Products Should It Show?",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "In the study, the median category held 15 products, nearly a third had eight or fewer, and 7.6% were empty."
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/employee-advocacy-program/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Employee Advocacy Program: How to Get Your Team on LinkedIn",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "LinkedIn found that 2% of employees who share company content drive 20% of overall engagement."
+    },
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "LinkedIn reports that 86% of employees in a formal social media advocacy program said it had a positive impact on their career."
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "8 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/enterprise-sales-strategy/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Enterprise Sales Strategy: Master the Enterprise Sales Process",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/google-ads-automation-drift/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Google Ads Automation Drift: How to Catch It Before It Costs You",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/how-long-does-seo-take-to-work/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "How Long Does SEO Take to Work? Realistic SEO Timeline by Industry",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/how-much-does-google-ads-cost/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "How Much Does Google Ads Cost? A Budget Guide Before You Spend",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "The same report puts the average cost per lead at $70.11 and the average conversion rate at 7.52%."
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog-posts/conversions/how-to-lower-the-cost-of-google-ads-and-get-better-conversions/ -> 200 (redirects to https://www.singlegrain.com/blog/google-ads-strategies/)"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/how-to-measure-brand-awareness/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "How to Measure Brand Awareness: Easy-to-Manage KPI Checklist",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/hubspot-mcp/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "HubSpot MCP: Should You Let Claude or ChatGPT Work in Your CRM?",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/influencer-contract-no-ai-clause/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Influencer Contracts: Should Yours Include a No-AI Clause?",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/link-building/best-llm-tracking-software-for-brand-visibility-in-2025/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Best LLM Tracking Software for Brand Visibility in 2025",
+   "published": "2025-11-10",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "4 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/linkedin-ads-cost/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "How Much Do LinkedIn Ads Cost? Budget Minimums and Bid Options",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/marketing-attribution-models/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Marketing Attribution Models: Which One Should Your Team Trust?",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/media-plan/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "How to Build a Media Plan: Template, Budget Splits and Examples",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/north-star-metric/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "North Star Metric: How to Pick a Framework (with Examples!)",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/personalized-search/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Personalized Search Is Coming to Google: What Should SEO Change?",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/saas-magic-number/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "SaaS Magic Number: Is It Time to Spend More on SaaS Growth?",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "2010: Partner Rory O’Driscoll explained the calculation and the 1x benchmark in a 2010 post."
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2010: Rory O’Driscoll , a partner at Scale Venture Partners, explained the idea in 2010."
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "9 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "2010: Partner Rory O’Driscoll explained the calculation and the 1x benchmark in a 2010 post.",
+     "p": 0.9,
+     "sources": [
+      {
+       "url": "https://www.scalevp.com/blog/magic-number-facts",
+       "title": "Magic Number Facts | Insights | Scale"
+      },
+      {
+       "url": "https://cxcash.com/metrics/magic-number",
+       "title": "SaaS Magic Number: Formula, Calculator & Benchmarks"
+      },
+      {
+       "url": "https://www.scalevp.com/insights/magic-number-facts",
+       "title": "Magic Number Facts - Scale Venture Partners"
+      }
+     ]
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/seo-contract/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "SEO Contract: What Should It Include Before You Hire an Agency?",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/seo-poisoning/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "SEO Poisoning: How to Check If Your Site Has Been Hijacked",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/thin-content/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Thin Content in AI Search: What Google Now Calls Commodity Pages",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/where-does-chatgpt-get-its-information/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "Where Does ChatGPT Get Its Information? How to Get Cited More",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "A Semrush study covered by Search Engine Land found ChatGPT’s citations to social and user-generated content sites fell 44% from January to August, while Google’s AI products cited those sites 52% more."
+    },
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "In the Bing study, about 2% of URLs carried half of all citations."
+    },
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "Watch referral traffic from AI tools in your analytics, while keeping in mind the Semrush study found AI assistants drove just 0.14% of sessions to the tracked UGC sites."
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/wordpress-alternatives/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "WordPress Alternatives: 7 Best CMS Options for Marketing Sites",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "Search Engine Journal’s analysis of W3Techs data shows WordPress dropped 4.8 points over the year, while Shopify rose from 4.9% to 5.5% and Wix moved from 4.1% to 4.2%."
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ymyl-ai-overviews/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "YMYL and AI Overviews: How to Protect Your Health or Money Pages",
+   "published": "2026-12-04",
+   "modified": "2026-12-04",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/youtube-ads-cost/",
+   "lastmod": "2026-12-04",
+   "live": true,
+   "title": "How Much Do YouTube Ads Cost? Pricing by Format and Bid Type",
+   "published": "2026-12-04",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-04T22:16+00:00",
+   "was_failing": false,
+   "news": true
+  }
+ ]
+}
