@@ -1,0 +1,489 @@
+{
+ "summary": {
+  "run_at": "2026-12-06T22:12+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 6,
+  "queued_left": 0,
+  "failing_now": 17,
+  "new_failures": 0,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 0,
+  "parallel_cost_usd": 0.0,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/analytics/competitive-website-analysis-tools/",
+   "lastmod": "2026-12-06",
+   "live": true,
+   "title": "9 Tools to Easily Perform Competitive Website Analysis",
+   "published": "2019-08-01",
+   "modified": "2026-12-06",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.npr.org/2012/09/04/160574895/transcript-julian-castros-dnc-keynote-address"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2017/06/21-Point-On-Page-SEO-Checklist.pdf"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://money.cnn.com/2015/04/01/news/pet-rock-founder-gary-dahl-dead/index.html"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.forbes.com/sites/jiawertz/2019/05/01/why-marketing-your-product-is-more-important-than-the-product-itself/#62143e3f21a1"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.cnbc.com/2019/05/01/how-jollibee-beat-competition-from-mcdonalds-to-build-a-global-brand.html"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.cnbc.com/2019/05/01/how-jollibee-beat-competition-from-mcdonalds-to-build-a-global-brand.html"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2017/06/21-Point-On-Page-SEO-Checklist.pdf"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2017/06/21-Point-On-Page-SEO-Checklist.pdf"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "1975: In 1975, the ad executive launched a line of smooth stones marketed as live pets with custom cardboard boxes with straw and breathing holes."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "1975: By February of 1975, Gary Dahl had sold 1.5 million pet rocks for four dollars each: Granted, this product was a fad and died out after six months (though what did he care – he became a millionaire)."
+    },
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "If you want to get the most detailed reports on your competitors’ SEO campaigns, basic plans are available for $99 a month, which will allow you to access up to five million data rows."
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "18 internal links, none to /agency/, /services/ or the service sitemap"
+    },
+    {
+     "rule": "link_unchecked",
+     "name": "Internal link could not be checked",
+     "evidence": "https://www.singlegrain.com/blog-posts/search-engine-optimization/seo-broken-link-linkbuilding/ -> 301"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/podcast/canvaspops-genius-customer-acquisition-strategy-innovated-competition/ -> 410"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/user-experience/making-data-driven-decisions-for-better-website-ux/ -> 410"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link https://www.npr.org/2012/09/04/160574895/transcript-julian-castros-dnc-keynote-address",
+     "p": 0.18,
+     "sources": []
+    },
+    {
+     "claim": "link https://www.singlegrain.com/wp-content/uploads/2017/06/21-Point-On-Page-SEO-Checklist.pdf",
+     "p": 0.33,
+     "sources": []
+    },
+    {
+     "claim": "link https://money.cnn.com/2015/04/01/news/pet-rock-founder-gary-dahl-dead/index.html",
+     "p": 0.7,
+     "sources": [
+      {
+       "url": "https://www.cnn.com/2015/04/01/news/pet-rock-founder-gary-dahl-dead",
+       "title": "Pet Rock founder Gary Dahl dead at 78 | CNN Business"
+      },
+      {
+       "url": "https://www.nytimes.com/2015/04/01/us/gary-dahl-inventor-of-the-pet-rock-dies-at-78.html",
+       "title": "Gary Dahl, Inventor of the Pet Rock, Dies at 78 - The New York Times"
+      },
+      {
+       "url": "https://apnews.com/general-news-c1b18cf80db7472c960b01f4b8c487b5",
+       "title": "Gary Dahl, creator of 70s fad Pet Rock, dies at 78 in US | AP News"
+      }
+     ]
+    },
+    {
+     "claim": "link https://www.forbes.com/sites/jiawertz/2019/05/01/why-marketing-your-product-is-more-important-than-the-product-itself/#62143e3f21a1",
+     "p": 0.23,
+     "sources": []
+    },
+    {
+     "claim": "link https://www.cnbc.com/2019/05/01/how-jollibee-beat-competition-from-mcdonalds-to-build-a-global-brand.html",
+     "p": 0.58,
+     "sources": [
+      {
+       "url": "https://www.theatlantic.com/magazine/2026/01/jollibee-fried-chicken-american-fast-food/684949/",
+       "title": "Can Jollibee Beat American Fast Food at Its Own Game?"
+      },
+      {
+       "url": "https://www.fortune.com/asia/2024/06/17/jollibee-southeast-asia-500-jfc-ernesto-tanmantiong-acquisitions-global-brands",
+       "title": "How Jollibee CEO Ernesto Tanmantiong is scaling his restaurant business beyond the Philippines | Fortune"
+      },
+      {
+       "url": "https://www.cnbc.com/make-it/2019/05/01/how-jollibee-beat-competition-from-mcdonalds-to-build-a-global-brand.html",
+       "title": "How Jollibee beat competition from McDonald's to build a global brand"
+      }
+     ]
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-06T22:12+00:00",
+   "was_failing": true,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/conversions/ultimate-guide-to-conversion-rate-optimization/",
+   "lastmod": "2026-12-06",
+   "live": true,
+   "title": "The Ultimate Guide to Conversion Rate Optimization - Single Grain",
+   "published": "2017-01-03",
+   "modified": "2026-12-06",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link http://www.wordstream.com/blog/ws/2015/05/21/how-much-does-adwords-cost"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2015: Facebook ads are still relatively underpriced, but they’re rising quickly: average CPC is around 40 cents worldwide , an increase of about 10 cents from 2015."
+    },
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "Once they tested this hypothesis through a variation page, they found that it did indeed beat the control by 89.97%."
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "5 internal links, none to /agency/, /services/ or the service sitemap"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/conversions-2/5-important-landing-page-elements-you-should-be-ab-testing/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/conversions/5-important-landing-page-elements-you-should-be-ab-testing/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/conversions-2/create-ctas-actually-cause-action/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/conversions/create-ctas-actually-cause-action/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/conversions-2/how-to-set-up-goals-funnels-google-analytics-v5/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/conversions/how-to-set-up-goals-funnels-google-analytics-v5/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/marketing-funnels/step-by-step-guide-how-to-build-a-high-quality-marketing-funnel/ -> 200 (redirects to https://www.singlegrain.com/blog/how-to-create-marketing-funnel/)"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link http://www.wordstream.com/blog/ws/2015/05/21/how-much-does-adwords-cost",
+     "p": 0.79,
+     "sources": [
+      {
+       "url": "https://www.wordstream.com/blog/conversion-rate-benchmarks?id=115",
+       "title": "Conversion Rate Benchmarks for YOUR Industry (Exclusive Data!) | WordStream"
+      },
+      {
+       "url": "http://www.wordstream.com/blog/google-ads-cost",
+       "title": "How Much Does Google Ads Cost? | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+       "title": "Google Ads Benchmarks 2026: Competitive Data & Insights for Every Industry | WordStream"
+      }
+     ]
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-06T22:12+00:00",
+   "was_failing": true,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/link-building/5-types-of-guest-post-content-that-support-your-link-building/",
+   "lastmod": "2026-12-06",
+   "live": true,
+   "title": "5 Types of Guest-Post Content that Support Your Link-Building Efforts",
+   "published": "2019-04-22",
+   "modified": "2026-12-06",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2019/04/Content-Expansion.pdf"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2019/04/Content-Expansion.pdf"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.singlegrain.com/wp-content/uploads/2019/04/Content-Expansion.pdf"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2018: It’s also one of the best types of content to present on your site, your blog and social posts — speaking to all of your audiences.” For example, with proprietary data, you can make broader statements like: “X retailers publish on Twitter X"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2019: Better yet, you can use it to pitch ideas like: 5 Resources for New Marketers in 2019 And then list your e-book alongside other related e-books."
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog-posts/blogging/10-ways-to-generate-topics-and-write-high-ranking-blog-posts/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/5-great-ways-to-ideate-for-your-blog-posts/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/digital-marketing/marketers-guide-to-link-building/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/link-building/the-ultimate-guide-to-link-building-with-content/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/episodes/marketing-school/7-ways-to-nail-the-skyscraper-technique-ep-92/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/link-building/the-ultimate-guide-to-link-building-with-content/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/marketing-strategy/guide-to-competitive-pricing-strategies-b2c-b2b/ -> 200 (redirects to https://www.singlegrain.com/marketing-strategy/competitive-pricing-strategies-b2c-b2b/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/seo/influencer-marketing-for-seo-how-to-build-links-with-influencer-outreach/ -> 200 (redirects to https://www.singlegrain.com/content-marketing-strategy-2/guide-influencer-marketing/)"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link https://www.singlegrain.com/wp-content/uploads/2019/04/Content-Expansion.pdf",
+     "p": 0.31,
+     "sources": []
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-06T22:12+00:00",
+   "was_failing": true,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/link-building/best-llm-tracking-software-for-brand-visibility-in-2025/",
+   "lastmod": "2026-12-06",
+   "live": true,
+   "title": "Best LLM Tracking Software for Brand Visibility in 2025",
+   "published": "2025-11-10",
+   "modified": "2026-12-06",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "4 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-06T22:12+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/link-building/internal-linking-best-practices-to-boost-your-seo-in-2026/",
+   "lastmod": "2026-12-06",
+   "live": true,
+   "title": "Internal Linking Best Practices to Boost Your SEO in 2026",
+   "published": "2025-10-29",
+   "modified": "2026-12-06",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "4 internal links, none to /agency/, /services/ or the service sitemap"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog-posts/link-building/are-backlinks-still-good-for-seo/ -> 200 (redirects to https://www.singlegrain.com/blog/ms/ai-and-writing-2/)"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-06T22:12+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/pay-per-click/alternative-ad-networks/",
+   "lastmod": "2026-12-06",
+   "live": true,
+   "title": "15 Best Alternative Ad Networks to Google | Single Grain",
+   "published": "2023-11-14",
+   "modified": "2026-12-06",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.wordstream.com/blog/ws/2016/02/29/google-adwords-industry-benchmarks"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.wordstream.com/blog/ws/2017/02/28/facebook-advertising-benchmarks"
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://www.wordstream.com/blog/ws/2015/02/25/bings-ads-vs-google-adwords"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2008: 6) BuySellAds Operating since 2008, BuySellAds (BSA) offers advertisers a mix of display ads, media buys, sponsored content and custom unit opportunities."
+    },
+    {
+     "rule": "video_not_embedded",
+     "name": "His video linked, not embedded",
+     "evidence": "2 video(s) linked, 0 players embedded"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=fwnENGothDk"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=YeKxOPGK8H8"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog/ms/website-conversion-optimization/ -> 200 (redirects to https://www.singlegrain.com/blog/conversion-rate-optimization/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/digital-marketing/how-to-set-up-a-high-converting-facebook-retargeting-campaign/ -> 200 (redirects to https://www.singlegrain.com/blog/ms/ai-and-writing-10/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/seo/click-through-rates/ -> 200 (redirects to https://www.singlegrain.com/conversion-rate/increase-organic-ctr/)"
+    },
+    {
+     "rule": "no_toc",
+     "name": "No table of contents",
+     "evidence": "no auto-toc block"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link https://www.wordstream.com/blog/ws/2016/02/29/google-adwords-industry-benchmarks",
+     "p": 0.81,
+     "sources": [
+      {
+       "url": "https://www.wordstream.com/blog/2026-google-ads-benchmarks",
+       "title": "Google Ads Benchmarks 2026: Competitive Data & Insights for Every Industry | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/2025-google-ads-benchmarks?product=machine-learning",
+       "title": "Google Ads Benchmarks 2025: Competitive Data & Insights for Every Industry | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/2024-google-ads-benchmarks",
+       "title": "Google Ads Benchmarks 2024: New Trends & Insights for Key Industries | WordStream"
+      }
+     ]
+    },
+    {
+     "claim": "link https://www.wordstream.com/blog/ws/2017/02/28/facebook-advertising-benchmarks",
+     "p": 0.82,
+     "sources": [
+      {
+       "url": "https://www.wordstream.com/ppc-benchmarks",
+       "title": "Digital Benchmarks by Industry: PPC | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/facebook-ads-benchmarks-2026",
+       "title": "Facebook Ads Benchmarks 2026: NEW Data, Trends, & Insights for Your Industry | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/resources/facebook-benchmarks",
+       "title": "Facebook Ads Benchmarks for 2026: NEW Data, Trends, & Insights for Your Industry | WordStream"
+      }
+     ]
+    },
+    {
+     "claim": "link https://www.wordstream.com/blog/ws/2015/02/25/bings-ads-vs-google-adwords",
+     "p": 0.53,
+     "sources": [
+      {
+       "url": "https://www.wordstream.com/blog/google-ads-cost",
+       "title": "How Much Does Google Ads Cost? | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/google-ads-industry-benchmarks-lookup",
+       "title": "Google Ads Industry Benchmarks Lookup | WordStream"
+      },
+      {
+       "url": "https://www.wordstream.com/blog/online-advertising-costs",
+       "title": "The Comprehensive Guide to Online Advertising Costs for 2026"
+      }
+     ]
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-06T22:12+00:00",
+   "was_failing": true,
+   "news": true
+  }
+ ]
+}
