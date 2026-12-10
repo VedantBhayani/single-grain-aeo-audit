@@ -1,0 +1,100 @@
+{
+ "summary": {
+  "run_at": "2026-12-10T05:23+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 3,
+  "queued_left": 0,
+  "failing_now": 17,
+  "new_failures": 0,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 0,
+  "parallel_cost_usd": 0.0,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-powered-cro-agency-buying-guide/",
+   "lastmod": "2026-12-09",
+   "live": true,
+   "title": "AI-Powered CRO Agency Buying Guide - Single Grain",
+   "published": "2026-10-06",
+   "modified": "2026-12-09",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=BMrySbBbzY8"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=yulSDGfeSbs"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/agency/managed-marketing-agents/ -> 404"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/conversion-rate-optimization/ -> 200 (redirects to https://www.singlegrain.com/glossary/what-is-conversion-rate-optimization/)"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-10T05:23+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/how-to-find-the-best-instagram-hooks-with-jev-and-meta-muse-v2/",
+   "lastmod": "2026-12-09",
+   "live": true,
+   "title": "Instagram Hooks: How to Find Winners With Jev and Meta Muse",
+   "published": "2026-10-14",
+   "modified": "2026-12-09",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "4 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-10T05:23+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/seedance-2-0-ai-video-ads/",
+   "lastmod": "2026-12-09",
+   "live": true,
+   "title": "Seedance 2.0: How Marketers Turn AI Video Into Winning Ads",
+   "published": "2026-10-13",
+   "modified": "2026-12-09",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "9 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-10T05:23+00:00",
+   "was_failing": false,
+   "news": true
+  }
+ ]
+}
