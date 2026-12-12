@@ -1,0 +1,526 @@
+{
+ "summary": {
+  "run_at": "2026-12-12T07:21+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 22,
+  "queued_left": 0,
+  "failing_now": 19,
+  "new_failures": 2,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 0,
+  "parallel_cost_usd": 0.0,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/agent-engine-optimization-b2a-guide/",
+   "lastmod": "2026-12-10",
+   "live": true,
+   "title": "Agent Engine Optimization B2A Guide: Ship Call Endpoints",
+   "published": "2026-12-10",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-influencers-brands/",
+   "lastmod": "2026-12-10",
+   "live": true,
+   "title": "AI Influencers for Brands: Hype, Risks, and Smart Uses",
+   "published": "2026-10-15",
+   "modified": "2026-12-10",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "4 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-seo-agency-vs-traditional-seo-agency/",
+   "lastmod": "2026-12-10",
+   "live": true,
+   "title": "AI SEO vs Traditional SEO Agency: Which Buyer SLAs Win?",
+   "published": "2026-12-10",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/done-for-you-seo-service-vs-diy-ai-seo-software/",
+   "lastmod": "2026-12-10",
+   "live": true,
+   "title": "Done-for-You SEO vs DIY AI Software: Fund Operators First",
+   "published": "2026-12-10",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/how-to-hire-forward-deployed-ai-marketing-engineers/",
+   "lastmod": "2026-12-10",
+   "live": true,
+   "title": "Hire Forward Deployed AI Marketing Engineers: Rubric First",
+   "published": "2026-12-10",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/i-fired-my-youtube-team-here-is-what-ai-youtube-automation-did-to-my-views/",
+   "lastmod": "2026-12-10",
+   "live": true,
+   "title": "AI YouTube Automation: How My Views Went From 300 to 8,000",
+   "published": "2026-10-16",
+   "modified": "2026-12-10",
+   "hard": [
+    {
+     "rule": "video_unavailable",
+     "name": "Cited video does not resolve",
+     "evidence": "https://www.youtube.com/watch?v=D5MeFtrnuOE -> oEmbed 403"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "video_not_embedded",
+     "name": "His video linked, not embedded",
+     "evidence": "1 video(s) linked, 0 players embedded"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=D5MeFtrnuOE"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": true,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/managed-revenue-ai-agent-deployment-guide/",
+   "lastmod": "2026-12-10",
+   "live": true,
+   "title": "How Managed Revenue AI Agent Deployment Stops Context Rot",
+   "published": "2026-12-10",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/mcp-gateway-marketing-stack-integration-guide/",
+   "lastmod": "2026-12-10",
+   "live": true,
+   "title": "MCP Gateway Marketing Stack Guide: RevOps Decision Gates",
+   "published": "2026-12-10",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/outsourced-growth-marketing-team-vs-hiring-vp-marketing/",
+   "lastmod": "2026-12-10",
+   "live": true,
+   "title": "Outsourced Growth Team vs VP Hire: Recruiting Delay Cost",
+   "published": "2026-12-10",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/10-pipeline-generation-strategies/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "Pipeline Generation: 10 Strategies Ranked by Lead Quality",
+   "published": "2026-12-11",
+   "modified": "",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+    }
+   ],
+   "warn": [],
+   "suggestions": [
+    {
+     "claim": "link https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+     "p": 0.09,
+     "sources": []
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-native-marketing-partner-vs-legacy-agency/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "AI-Native Partner vs Legacy Agency: Who Scales Pipeline?",
+   "published": "2026-12-10",
+   "modified": "2026-12-11",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 year, not a cited stat",
+     "evidence": "2019: They also stop teams from buying a pod slogan while still operating like a 2019 retainer."
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/b2b-appointment-setting-book-meetings-that-close/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "What Is B2B Appointment Setting? How to Book Meetings That Close",
+   "published": "2026-12-11",
+   "modified": "",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+     "p": 0.09,
+     "sources": []
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/chatgpt-business-hub/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "ChatGPT Business Hub: How to Claim Your Brand (& Tracking!)",
+   "published": "2026-12-11",
+   "modified": "2026-12-11",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/claude-meetings/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "How to Use Claude Meetings: Setup and Uses for Marketing Teams",
+   "published": "2026-12-11",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "9 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/enterprise-ai-content-governance-framework/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "Enterprise AI Content Governance Framework Buyer Checklist",
+   "published": "2026-12-11",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/forward-deployed-marketer/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "How to Embed a Forward Deployed Marketer Who Ships Agents - Single Grain",
+   "published": "2026-09-16",
+   "modified": "2026-12-11",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "2011: For supporting evidence, a 2011 Harvard Business Review article reported an audit of 2,241 U.S."
+    },
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://hbr.org/2011/03/the-short-life-of-online-sales-leads"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "video_not_embedded",
+     "name": "His video linked, not embedded",
+     "evidence": "7 video(s) linked, 0 players embedded"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=Qzx1tA8seMw"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=cx9UKy3LA9E"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=FQ3v-rHyHuY"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=wWxJBzEbEJA"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=fiznz_2gApU"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=4CkvQjFrvZw"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=7E0HTog979s"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "2011: For supporting evidence, a 2011 Harvard Business Review article reported an audit of 2,241 U.S.",
+     "p": 0.19,
+     "sources": []
+    },
+    {
+     "claim": "link https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+     "p": 0.09,
+     "sources": []
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": true,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/gemini-4-neon-ai-mode/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "Gemini 4 Neon vs Hydrogen in AI Mode: How to Test Your Prompts",
+   "published": "2026-12-11",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "8 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/google-favorites-preferred-sources/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "Google Preferred Sources Is Now Favorites: How to Get Added",
+   "published": "2026-12-11",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/how-to-improve-lead-quality/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "How to Improve Lead Quality: Top Tips on Lead Quality vs Quantity",
+   "published": "2026-12-11",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/managed-ai-marketing-agents-vs-hiring-marketing-ops/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "Managed AI Agents vs Hiring Marketing Ops: Which Scales?",
+   "published": "2026-12-10",
+   "modified": "2026-12-11",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/openai-dots-vs-grok-bot-vs-meta-muse/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "OpenAI Dots vs Grok Bot vs Meta Muse: Best Team AI Agent?",
+   "published": "2026-10-11",
+   "modified": "2026-12-11",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "8 internal links, none to /agency/, /services/ or the service sitemap"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog-posts/how-to-find-the-best-instagram-hooks-with-jev-and-meta-muse/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/how-to-find-the-best-instagram-hooks-with-jev-and-meta-muse-v2/)"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/seo-mcp-servers/",
+   "lastmod": "2026-12-11",
+   "live": true,
+   "title": "SEO MCP Servers: Which Are Worth Connecting to Your Agent?",
+   "published": "2026-12-11",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "The report says it’s free to self-host under the AGPL-3.0 license, with a hosted free plan for one site and paid plans of $29 a month for two sites or $79 a month for five."
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-12T07:21+00:00",
+   "was_failing": false,
+   "news": true
+  }
+ ]
+}
