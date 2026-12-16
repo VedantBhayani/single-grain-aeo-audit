@@ -1,0 +1,83 @@
+{
+ "summary": {
+  "run_at": "2026-12-16T22:27+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 2,
+  "queued_left": 0,
+  "failing_now": 19,
+  "new_failures": 0,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 0,
+  "parallel_cost_usd": 0.0,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-performance-review-daily-standup-bot/",
+   "lastmod": "2026-12-16",
+   "live": true,
+   "title": "AI Performance Review: Can Daily Feedback Help Your Team?",
+   "published": "2026-12-16",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "video_not_embedded",
+     "name": "His video linked, not embedded",
+     "evidence": "4 video(s) linked, 0 players embedded"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=B1vdxZXJqes"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=tTruM2VB9C0"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=rSKwyE5_EJA"
+    },
+    {
+     "rule": "video_no_timestamp",
+     "name": "Video link has no timestamp",
+     "evidence": "https://www.youtube.com/watch?v=1Kbe_p-9BpM"
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-16T22:27+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/marketing-to-ai-agents-how-im-getting-my-brand-on-their-shortlist/",
+   "lastmod": "2026-12-16",
+   "live": true,
+   "title": "Marketing to AI Agents: How to Win When the Buyer Is a Bot",
+   "published": "2026-10-15",
+   "modified": "2026-12-16",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-16T22:27+00:00",
+   "was_failing": false,
+   "news": true
+  }
+ ]
+}
