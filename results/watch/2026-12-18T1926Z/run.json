@@ -1,0 +1,286 @@
+{
+ "summary": {
+  "run_at": "2026-12-18T19:24+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 11,
+  "queued_left": 0,
+  "failing_now": 20,
+  "new_failures": 1,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 1,
+  "parallel_cost_usd": 0.001,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/ai-crawler/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "What Is an AI Crawler? How to Check If Bots Can Read Your Site",
+   "published": "2026-12-18",
+   "modified": "2026-12-18",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/best-time-to-send-cold-email/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "Best Time to Send Cold Email: Proven Research & How to Test",
+   "published": "2026-12-18",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "In Sales.co’s 1.33 million-email study, every hour from 10am to 7pm Eastern landed between 0.39% and 0.51% human replies."
+    },
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "The same study found the 11pm to 1am hours dropped to between 0.22% and 0.29%."
+    },
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "Smartlead’s benchmark of more than 850 million emails shows weekday reply rates between 0.87% and 0.91%."
+    },
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "Google also asks all senders to keep spam rates reported in Postmaster Tools below 0.3%."
+    },
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/customer-acquisition-strategies/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "8 Customer Acquisition Strategies That Work (With Examples)",
+   "published": "2026-12-18",
+   "modified": "2026-12-18",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "9 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/first-mover-advantage/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "Is First Mover Advantage Real? Truth on First vs Second Movers",
+   "published": "2026-12-18",
+   "modified": "",
+   "hard": [
+    {
+     "rule": "stale_source",
+     "name": "Pre-2020 source",
+     "evidence": "link https://hbr.org/2005/04/the-half-truth-of-first-mover-advantage"
+    }
+   ],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [
+    {
+     "claim": "link https://hbr.org/2005/04/the-half-truth-of-first-mover-advantage",
+     "p": 0.81,
+     "sources": [
+      {
+       "url": "https://link.springer.com/article/10.1007/s13162-025-00326-9",
+       "title": "Securing early-mover advantage in technology markets: Insights from the field on the contingent influence of organizational will and skill |"
+      },
+      {
+       "url": "https://isoglu.com/insights/journal/first-mover-advantage-depends-on-the-measurement-and-the-market",
+       "title": "First-mover advantage: what the evidence on pioneers shows"
+      },
+      {
+       "url": "https://anderson-review.ucla.edu/how-first-mover-advantage-once-unquestioned-lost-its-grip-on-entrepreneurs-and-business-researchers",
+       "title": "How First-Mover Advantage, Once Unquestioned, Lost Its Grip on Entrepreneurs and Business Researchers - UCLA Anderson Review"
+      }
+     ]
+    }
+   ],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/how-much-to-charge-for-sponsorship-brand-guide/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "How Much to Charge for Sponsorship: Brand Sponsorship Guide",
+   "published": "2026-11-11",
+   "modified": "2026-12-18",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/content-marketing-3/turning-webinars-and-podcasts-into-ai-discoverable-assets/ -> 200 (redirects to https://www.singlegrain.com/ai-transformation-services/)"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/niche-marketing-examples/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "Niche Marketing Examples: Strategies for Narrow Audiences",
+   "published": "2026-12-18",
+   "modified": "2026-12-18",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/pay-per-appointment-lead-generation/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "Pay Per Appointment Lead Generation: What Is It?",
+   "published": "2026-12-18",
+   "modified": "2026-12-18",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/poas-vs-roas/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "Profit on Ad Spend (POAS) vs ROAS: How to Calculate and Use It",
+   "published": "2026-12-18",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/saas-spend-management/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "SaaS Spend Management: Finding Hidden Software Costs With AI",
+   "published": "2026-12-18",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/synthetic-users/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "Synthetic Users: Can AI Personas Test Your Landing Page First?",
+   "published": "2026-12-18",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/youtube-influencer-marketing-buy-sponsor-reads-costs/",
+   "lastmod": "2026-12-18",
+   "live": true,
+   "title": "YouTube Influencer Marketing: How to Buy Sponsor Reads",
+   "published": "2026-12-18",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-18T19:24+00:00",
+   "was_failing": false,
+   "news": true
+  }
+ ]
+}
