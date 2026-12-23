@@ -1,0 +1,247 @@
+{
+ "summary": {
+  "run_at": "2026-12-23T20:22+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 11,
+  "queued_left": 0,
+  "failing_now": 20,
+  "new_failures": 0,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 0,
+  "parallel_cost_usd": 0.0,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/brand-lift-study/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "What Is a Brand Lift Study? How It Works and What It Costs",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "Google Ads Help lists a minimum budget across ten days that starts at $5,000 for one survey question."
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/click-to-whatsapp-ads/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "Click to WhatsApp Ads: How to Set Them Up and Track Purchases",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/expired-domains-seo/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "Buying Expired Domains for SEO: Can Old Spam History Hurt You?",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/google-ads-not-converting/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "Google Ads Not Converting? 10 Fixes for Clicks Without Sales",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "8 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/google-search-console-social-media/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "Search Console Social Media Reports: Track Posts Beside Your Site",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/how-to-get-on-google-discover/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "How to Get on Google Discover: 7 Tips to Earn More Traffic",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "unsourced_claim",
+     "name": "Claimed stat with no link in its paragraph",
+     "evidence": "A NewzDash analysis found the median article lasts about 28 hours, while pages that appeared on four or more days drew roughly 90% of clicks in a 100+ publisher study."
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/instagram-ai-label/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "Instagram AI Label Rules: Will Unlabeled AI Content Lose Reach?",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/linkedin-brand-awareness-ads/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "LinkedIn Brand Awareness Ads: What the Right Rail Change Means",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/max-cpc/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "Max CPC Explained: Bids, Caps, and Microsoft's 2027 Change",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/outsourced-marketing/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "Outsourced Marketing: When to Hire a Team vs Build In-House",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "7 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  },
+  {
+   "url": "https://www.singlegrain.com/blog-posts/responsive-search-ads/",
+   "lastmod": "2026-12-23",
+   "live": true,
+   "title": "Responsive Search Ads: How They Work, Best Practices, and Sitelinks",
+   "published": "2026-12-23",
+   "modified": "",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "no_service_link",
+     "name": "No link to a service page",
+     "evidence": "6 internal links, none to /agency/, /services/ or the service sitemap"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-23T20:22+00:00",
+   "was_failing": false,
+   "news": true
+  }
+ ]
+}
