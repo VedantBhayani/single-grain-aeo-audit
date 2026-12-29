@@ -1,0 +1,53 @@
+{
+ "summary": {
+  "run_at": "2026-12-29T21:40+00:00",
+  "mode": "new",
+  "since": null,
+  "baseline": "2026-10-14",
+  "checked": 1,
+  "queued_left": 0,
+  "failing_now": 20,
+  "new_failures": 0,
+  "fixed": 0,
+  "not_live": 0,
+  "retry_next_run": 0,
+  "cannot_check": 0,
+  "parallel_calls": 0,
+  "parallel_cost_usd": 0.0,
+  "ai_note": null,
+  "sitemap_errors": []
+ },
+ "posts": [
+  {
+   "url": "https://www.singlegrain.com/blog-posts/21-grok-bot-use-cases-i-run-across-my-agency-without-losing-control/",
+   "lastmod": "2026-12-29",
+   "live": true,
+   "title": "21 Grok Bot Use Cases: Where Each Bot Stops for Approval",
+   "published": "2026-10-15",
+   "modified": "2026-12-29",
+   "hard": [],
+   "warn": [
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog-posts/jev-sales-call-to-timestamped-article-brief/ -> 200 (redirects to https://www.singlegrain.com/blog-posts/jev-sales-call-analysis-timestamped-article-brief-v2/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/blog/artificial-intelligence/what-is-aeo-answer-engine-optimization/ -> 200 (redirects to https://www.singlegrain.com/blog/artificial-intelligence/what-is-geo-generative-engine-optimization/)"
+    },
+    {
+     "rule": "broken_internal_link",
+     "name": "Internal link that 404s or redirects",
+     "evidence": "https://www.singlegrain.com/content-marketing-strategy-2/using-content-consolidation-to-improve-ai-answer-accuracy/ -> 200 (redirects to https://www.singlegrain.com/content-marketing-strategy-2/featured-snippet-seo-for-the-ai-answer-era-in-2025/)"
+    }
+   ],
+   "suggestions": [],
+   "recheck": false,
+   "checked_at": "2026-12-29T21:40+00:00",
+   "was_failing": false,
+   "news": true
+  }
+ ]
+}
